@@ -1,0 +1,104 @@
+
+body{
+    font-family: "Roboto";
+    margin: 20px;
+    margin: left;
+    
+}
+
+table{
+    border-collapse: collapse;
+    border: 2px solid rgb(15, 15, 15) ;
+   letter-spacing: 1px;
+   font-size: 0.8rem;
+   font-family: "Roboto";
+   width: 648px;
+   max-width: 648px;
+}
+caption{
+    caption-side: bottom;
+    padding: 5px;
+    font-weight: bold;
+}
+.option{
+    background-color: black;
+}
+h2{
+    padding-left: 15px;
+    padding-top: 5px;
+    color: rgb(199, 195, 195);
+    background-color: black;
+    margin-bottom: 0;
+   width: 633px;
+   max-width: 633px;
+    
+}
+th,td{
+/* padding: 5px 15px 5px 15px; */
+padding: 20px 20px 20px 20px;
+}
+
+.table-head{
+    color: grey;
+    background-color: black;
+    font-weight: 900;
+}
+
+tr{
+    border-bottom: 1px solid grey;
+}
+.last-tr{
+    border-bottom: none;
+}
+.tbody-tag{
+    color: rgb(199, 195, 195);
+    background-color: black;
+   font-weight: bold;
+}
+.table-head .first-thead{
+   margin-left: 0px;
+   padding-right: 100px;
+} 
+.select-div{
+    background-color: rgb(115, 117, 117);
+    padding-left: 15px;
+    border: none;
+    width: 633px;
+    max-width: 633px;
+}
+
+.select-option{
+    border: none;
+    outline: none;
+    background-color: rgb(115, 117, 117);
+    color: white;
+    font-weight: bold;
+
+}
+
+.season-text{
+    border: none;
+    padding-top: 5px;
+    color: white;
+    font-weight: bold;
+    margin-top: 0px;
+}
+
+img{
+    width: 20px;
+    vertical-align: middle;
+}
+
+main{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.first-div .select-div .select-option option{
+    border: 2px solid red;
+}
+
+
+
